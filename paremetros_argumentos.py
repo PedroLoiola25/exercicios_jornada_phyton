@@ -83,3 +83,39 @@
 # convocar_selecao("Brasil","Alisson","Marquinhos","Bruno Guimarães","Vini Jr")
 
 # Exercício 11 – Recebendo argumentos nomeados com **kwargs
+
+# def mostrar_jogador(**dados) -> None:
+#     print(dados)
+#     for chave, valor in dados.items():
+#         print(f"{chave}: {valor}")
+
+# mostrar_jogador(nome="Marta", idade=40, posicao="Atacante")
+
+# Exercício 12 – Parâmetro normal e **kwargs
+
+# def cadastrar_time(nome: str, **informacoes) -> None:
+#     print(f"Time:{nome}")
+#     for k, v in informacoes.items():
+#         print(f"{k.capitalize()}: {v}")
+    
+# cadastrar_time("Brasil", tecnico="Carlo Ancelotti", continente="América do Sul" ,titulos=5)
+
+# Exercício 13 – *args e **kwargs juntos
+
+def registrar_partida(time_a: str, time_b:str, *eventos, **informacoes):
+    print(f"Jogo:{time_a} | {time_b}\n")
+    print(f"Eventos ocorridos:")
+    for evento in eventos:
+        print(f"{evento}")
+    print(f"\nInformações adicionais:")
+    for k, v in informacoes.items():
+        print(f"{k.capitalize()}: {v}")
+
+registrar_partida("Brasil",
+                  "Argentina",
+                  "Gol do Brasil",
+                  "Cartão amarelo",
+                  "Gol da Argentina",
+estadio="Maracanã",
+publico=70000
+)
